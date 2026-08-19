@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Website</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+height:100vh;
+}
+
+.page{
+display:none;
+height:100vh;
+width:100%;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+position:absolute;
+top:0;
+left:0;
+}
+
+.active{
+display:flex;
+}
+
+h1{
+color:white;
+font-size:60px;
+text-shadow:2px 2px 10px rgba(0,0,0,0.3);
+margin-bottom:30px;
+}
+
+.heart-btn{
+font-size:80px;
+cursor:pointer;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%,100%{transform:scale(1);}
+50%{transform:scale(1.2);}
+}
+
+.quote{
+color:white;
+font-size:22px;
+margin:10px;
+font-weight:bold;
+text-align:center;
+}
+
+.big-heart{
+font-size:120px;
+color:#ff0066;
+cursor:pointer;
+animation:beat 1s infinite;
+margin-top:20px;
+}
+
+.floating-heart{
+position:absolute;
+color:white;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+
+.photo-frame{
+width:300px;
+height:350px;
+border:8px solid white;
+border-radius:20px;
+background:white;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.photo-frame img{
+width: 50px;%;
+height: 50px;0%;
+object-fit:cover;
+}
+
+.text{
+font-size:35px;
+color:white;
+margin-bottom:20px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+<h1>Hi Vaishu ❤️</h1>
+<div class="heart-btn" onclick="showPage2()">❤️</div>
+<p style="color:white;margin-top:15px;">
+Click Here Heart
+</p>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+
+<div class="quote">❤️ You are my favorite notification ❤️</div>
+<div class="quote">❤️ Every love story is beautiful ❤️</div>
+<div class="quote">❤️ But ours is my favorite ❤️</div>
+<div class="quote">❤️ Forever starts with you ❤️</div>
+<div class="quote">❤️ You make my world brighter ❤️</div>
+
+<div class="big-heart" onclick="showPage3()">
+💖
+</div>
+
+<p style="color:white;font-size:20px;">
+this is for you
+</p>
+
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+
+<div class="text">this is my feeling for you ❤️</div>
+
+<div class="photo-frame">
+
+<!-- PHOTO ADD HERE -->
+<img src="data:image/jpeg;base64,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" alt="Our Photo">
+
+</div>
+
+</div>
+
+<script>
+
+function showPage2(){
+document.getElementById("page1").classList.remove("active");
+document.getElementById("page2").classList.add("active");
+}
+
+function showPage3(){
+document.getElementById("page2").classList.remove("active");
+document.getElementById("page3").classList.add("active");
+}
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.classList.add("floating-heart");
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
